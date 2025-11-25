@@ -1,0 +1,20 @@
+{
+  "name": "DeroriGmailJailed",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "description": "Jailed in Gmail.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "main.js"
+      ],
+      "run_at": "document_end",
+      "css": [
+        "filter.css"
+      ]
+    }
+  ]
+}
